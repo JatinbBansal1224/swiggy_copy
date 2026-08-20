@@ -4,7 +4,7 @@ const Error = () => {
   const err = useRouteError();
   console.log(err);
   return (
-    <div>
+    <div className="error-page">
       <h1>Ooops!!!</h1>
       <h2>Somthing not found</h2>
       <h3>

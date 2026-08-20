@@ -36,7 +36,7 @@ const ResturantsMenu = () => {
       <h2>{costForTwo}</h2>
       <h2>{cuisines.join(", ")}</h2>
       <h2>
-        {avgRating}({totalRatingsString}+ ratings)
+        {avgRating}({totalRatingsString} Ratings)
       </h2>
       <ul>
         {menu?.map((item) => (<li key={item.id}>{item.name} - ₹{item.price/100}</li>))}
